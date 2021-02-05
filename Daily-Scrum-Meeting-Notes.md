@@ -3,3 +3,6 @@ WSE Team 3 conducted our first meeting this evening. We went over our Jira board
 
 # 02/03/2021
 Kim started creating the database tables in MySQL. I also found a website called Mockaroo to generate the mock data.
+
+# 02/04/2021
+Kim has the database schema and mock data created.  Not sure where you want this uploaded in Git repository.  Can discuss on Saturday.
