@@ -8,6 +8,10 @@ Kim started creating the database tables in MySQL. I also found a website called
 Kim has the database schema and mock data created.  Not sure where you want this uploaded in Git repository.  Can discuss on Saturday.
 Eric started to create Homepage and SearchModal components. Added test cases
 
+Srikanth looked at developing a react based app in heroku.
+
+# 02/05/2021
+Srikanth  evaluated  using was amplify for the project.
 # 02/06/2021
 Eric has updated the Homepage component and will be discussing application flows today.
 Srikanth has been looking into Amplify and Heroku. He recommends AWS Amplify to host our applications
