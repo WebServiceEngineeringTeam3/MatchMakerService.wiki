@@ -6,3 +6,6 @@ Kim started creating the database tables in MySQL. I also found a website called
 
 # 02/04/2021
 Kim has the database schema and mock data created.  Not sure where you want this uploaded in Git repository.  Can discuss on Saturday.
+Eric started to create Homepage and SearchModal components. Added test cases
+
+# 02/06/2021
