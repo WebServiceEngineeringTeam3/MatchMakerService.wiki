@@ -10,3 +10,4 @@ Eric started to create Homepage and SearchModal components. Added test cases
 
 # 02/06/2021
 Eric has updated the Homepage component and will be discussing application flows today.
+Srikanth has been looking into Amplify and Heroku. He recommends AWS Amplify to host our applications
