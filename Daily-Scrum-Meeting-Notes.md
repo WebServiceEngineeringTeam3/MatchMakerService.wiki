@@ -14,5 +14,5 @@ Srikanth looked at developing a react based app in heroku.
 Srikanth  evaluated  using was amplify for the project.
 # 02/06/2021
 Eric has updated the Homepage component and will be discussing application flows today.
-Srikanth has been looking into Amplify and Heroku. He recommends AWS Amplify to host our applications
+Srikanth has been looking into Amplify and Heroku. He recommends AWS Amplify to host our applications.
 Currently, we do not have any impediments.
