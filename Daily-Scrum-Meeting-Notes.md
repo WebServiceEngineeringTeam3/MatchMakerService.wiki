@@ -9,3 +9,4 @@ Kim has the database schema and mock data created.  Not sure where you want this
 Eric started to create Homepage and SearchModal components. Added test cases
 
 # 02/06/2021
+Eric has updated the Homepage component and will be discussing application flows today.
