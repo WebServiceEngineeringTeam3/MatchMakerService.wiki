@@ -16,3 +16,6 @@ Srikanth  evaluated  using was amplify for the project.
 Eric has updated the Homepage component and will be discussing application flows today.
 Srikanth has been looking into Amplify and Heroku. He recommends AWS Amplify to host our applications.
 Currently, we do not have any impediments.
+
+# 02/07/2021
+Eric, Kimberly, and Srikanth conducted IPM for Sprint 2. We have created stories and tasks, and divided them among team members. Srikanth has been assigned to look into how to create pipelines for our apps in both prod and non-prod environments. Eric and Kimberly will begin to get more familiar with AWS services, and look into how to setup a database in AWS for our Java springboot app to use
