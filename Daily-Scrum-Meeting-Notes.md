@@ -19,3 +19,6 @@ Currently, we do not have any impediments.
 
 # 02/07/2021
 Eric, Kimberly, and Srikanth conducted IPM for Sprint 2. We have created stories and tasks, and divided them among team members. Srikanth has been assigned to look into how to create pipelines for our apps in both prod and non-prod environments. Eric and Kimberly will begin to get more familiar with AWS services, and look into how to setup a database in AWS for our Java springboot app to use
+
+# 02/13/2021
+Eric spent time looking into how to setup DynamoDB instance locally and how to connect Java Springboot app to interact with DynamoDB through Spring Data JPA. Added integration test cases to assert that the microservice is connecting to db and working properly
