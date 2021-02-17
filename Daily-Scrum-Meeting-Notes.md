@@ -31,3 +31,6 @@ Kim set up MySQL database on Cloud Clusters site.  Posted connection info to MS 
 
 # 02/16/2021
 Eric completed processPlayer endpoint to CREATE or UPDATE Player Profile. Need to attempt to deploy Java application to Amplify to see how it will behave in that environment
+
+# 02/16/2021
+Kim researched setting up DynamoDb on AWS Amplify.
