@@ -22,3 +22,6 @@ Eric, Kimberly, and Srikanth conducted IPM for Sprint 2. We have created stories
 
 # 02/13/2021
 Eric spent time looking into how to setup DynamoDB instance locally and how to connect Java Springboot app to interact with DynamoDB through Spring Data JPA. Added integration test cases to assert that the microservice is connecting to db and working properly
+
+# 02/16/2021
+Eric completed processPlayer endpoint to CREATE or UPDATE Player Profile. Need to attempt to deploy Java application to Amplify to see how it will behave in that environment
