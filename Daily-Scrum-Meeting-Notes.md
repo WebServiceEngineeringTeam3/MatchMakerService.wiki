@@ -41,3 +41,7 @@ Srikanth started to look at deploying java REST api end point in Amplify. No eas
 
 #02/19/2021
 Srikanth was able to deploy a NodeJS app in Amplify. But looks like Eric's approach is more practical.
+
+# 02/19/2021 Updated database on CloudClusters.  Dropped id field.  gamer_id field is primary key.
+
+# 02/20/2021 Created dump of Matchmaker db, structure and data.  Put on GitHub.
