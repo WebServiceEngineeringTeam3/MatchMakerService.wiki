@@ -1,0 +1,1 @@
+https://matchmakerservice-r34govutlq-ue.a.run.app/swagger-ui.html
