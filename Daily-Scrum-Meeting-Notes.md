@@ -29,6 +29,10 @@ Kim researched AWS Amplify.
 # 02/14/2021 
 Kim set up MySQL database on Cloud Clusters site.  Posted connection info to MS Teams.
 Srikanth started to look at deploying java REST api end point in Amplify.
+
+# 02/15/2021
+Kim added firstname, lastname, and age to database.  Generated data from Mockaroo for new fields.
+
 # 02/16/2021
 Eric completed processPlayer endpoint to CREATE or UPDATE Player Profile. Need to attempt to deploy Java application to Amplify to see how it will behave in that environment
  
