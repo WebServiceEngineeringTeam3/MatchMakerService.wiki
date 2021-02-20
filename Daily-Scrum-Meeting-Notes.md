@@ -39,7 +39,7 @@ Eric completed processPlayer endpoint to CREATE or UPDATE Player Profile. Need t
 Kim researched setting up DynamoDb on AWS Amplify.
 
 # 02/18/2021
-Srikanth started to look at deploying java REST api end point in Amplify. No easy way to do this. NodeJs is default and it creates a CRUD API
+Srikanth started to look at deploying java REST api end point in Amplify. No easy way to do this. NodeJs is default and it creates a CRUD API. 
 Eric looked into other Platform services to host apps. Pivotal Cloud Foundry unfortunately is no longer accepting new clients as of January 15th 2021. Started looking into Google Cloud Platform and after looking into some tutorials, was able to deploy java springboot application on Google Cloud Run. Tried to deploy React app to GCP but was unable to do so, getting an error about trying to upload too many files. Our team needs to do further research on how to host our apps in one platform
 
 # 02/19/2021
