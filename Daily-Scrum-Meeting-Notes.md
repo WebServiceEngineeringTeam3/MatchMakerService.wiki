@@ -28,9 +28,16 @@ Kim researched AWS Amplify.
 
 # 02/14/2021 
 Kim set up MySQL database on Cloud Clusters site.  Posted connection info to MS Teams.
-
+Srikanth started to look at deploying java REST api end point in Amplify.
 # 02/16/2021
 Eric completed processPlayer endpoint to CREATE or UPDATE Player Profile. Need to attempt to deploy Java application to Amplify to see how it will behave in that environment
+ 
 
 # 02/16/2021
 Kim researched setting up DynamoDb on AWS Amplify.
+
+#02/18/2021
+Srikanth started to look at deploying java REST api end point in Amplify. No easy way to do this. NodeJs is default and it creates a CRUD API
+
+#02/19/2021
+Srikanth was able to deploy a NodeJS app in Amplify. But looks like Eric's approach is more practical.
