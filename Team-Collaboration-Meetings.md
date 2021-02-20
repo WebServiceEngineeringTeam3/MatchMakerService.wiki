@@ -9,3 +9,6 @@ https://web.microsoftstream.com/video/a00f51f2-546f-4ef8-abaf-f4c64b2a54e4
 
 # 02/16/2021
 https://web.microsoftstream.com/video/665aee42-9863-4429-b07c-849871898b7a
+
+# 02/20/2021
+https://web.microsoftstream.com/video/62503dbb-322a-47ad-91f0-6f7742537678
