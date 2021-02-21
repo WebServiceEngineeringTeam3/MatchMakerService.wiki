@@ -49,3 +49,6 @@ Kim updated database on CloudClusters.  Dropped id field.  gamer_id field is pri
 
 # 02/20/2021 
 Kim created dump of Matchmaker db, structure and data.  Put on GitHub.
+
+# 02/21/2021
+Eric and Kim pair programmed on user interface. Users can now search for player profiles by gamer ID. Users can also create player profiles through the form page, but after clicking on submit button, UI gets stuck on Loading component even through the profile does get created through microservice. Need to work on fixing this issue
