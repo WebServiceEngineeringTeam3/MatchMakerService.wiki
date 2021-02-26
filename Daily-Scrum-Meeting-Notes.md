@@ -55,3 +55,6 @@ Eric and Kim pair programmed on user interface. Users can now search for player 
 
 # 02/23/2021
 Eric fixed the UI issue and got the Loading component unstuck. UI is now creating profiles correctly, and throwing error message when trying to create profile with existing gamerId
+
+# 02/25/2021
+Eric and Kim added unit test cases in java backend app for manager and service layers
