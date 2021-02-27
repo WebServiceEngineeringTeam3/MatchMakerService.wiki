@@ -21,3 +21,6 @@ https://web.microsoftstream.com/video/3de40ea3-9f56-4ab5-b62e-ce64a4a59148
 
 # 02/25/2021
 https://web.microsoftstream.com/video/68d0b094-04a9-4e30-9ec0-2919cbf51722
+
+# 02/27/2021
+https://web.microsoftstream.com/video/35fff7ac-1e05-4c34-9ea7-07964477b603
