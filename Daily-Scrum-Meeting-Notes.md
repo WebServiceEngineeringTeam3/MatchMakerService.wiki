@@ -53,8 +53,14 @@ Kim created dump of Matchmaker db, structure and data.  Put on GitHub.
 # 02/21/2021
 Eric and Kim pair programmed on user interface. Users can now search for player profiles by gamer ID. Users can also create player profiles through the form page, but after clicking on submit button, UI gets stuck on Loading component even through the profile does get created through microservice. Need to work on fixing this issue
 
+Srikanth started to investigate was code deploy for deployment
 # 02/23/2021
 Eric fixed the UI issue and got the Loading component unstuck. UI is now creating profiles correctly, and throwing error message when trying to create profile with existing gamerId
 
 # 02/25/2021
 Eric and Kim added unit test cases in java backend app for manager and service layers
+
+Srikanth : code deploy setup  complete , but deploy job failing. 
+
+# 02/26/2021
+Srikanth  still investigating  code deploy failure. 
