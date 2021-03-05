@@ -64,3 +64,5 @@ Srikanth : code deploy setup  complete , but deploy job failing.
 
 # 02/26/2021
 Srikanth  still investigating  code deploy failure. 
+
+# 03/04/2021 Added gamer_friends table to database.  Working on queries.
