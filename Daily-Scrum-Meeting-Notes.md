@@ -69,3 +69,6 @@ Srikanth  still investigating  code deploy failure.
 Added gamer_friends table to database.  Working on queries.
 Garrett : Fixed build warnings, Added .gitignore file to make sure the node_modules folder is not checked in. Resolved peer dependency issues. Looked at pipeline integration. 
 Eric and Garrett started to pair program on Search for Players functionality on the user interface. Modified mock backend service to only get a list of players and will start building FriendsPage component today
+
+# 03/06/2021
+Eric and Garrett added PlayerDetails component to render each Player information in a structured format, including the user's player statistics. Added test cases for PlayerDetails and FriendsPage components
