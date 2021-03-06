@@ -30,3 +30,6 @@ https://web.microsoftstream.com/video/3222f997-c578-4c4f-bffb-596404191f89
 
 # 03/04/2021
 https://web.microsoftstream.com/video/f13fa594-32d4-4d05-bc8a-460c855ad695
+
+# 03/06/2021
+https://web.microsoftstream.com/video/fa3e4edb-1509-40f0-8350-fdfffddbdbdd
