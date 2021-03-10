@@ -74,4 +74,4 @@ Eric and Garrett started to pair program on Search for Players functionality on 
 Eric and Garrett added PlayerDetails component to render each Player information in a structured format, including the user's player statistics. Added test cases for PlayerDetails and FriendsPage components
 
 # 03/09/2021
-Eric worked on adding functionality to select players in Friends Page, and add them as friends to player profile, displaying them on PlayerInfo Page
+Eric worked on adding functionality in user interface to select players in Friends Page, and add them as friends to player profile, displaying them on PlayerInfo Page
