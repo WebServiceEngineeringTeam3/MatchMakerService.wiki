@@ -75,3 +75,6 @@ Eric and Garrett added PlayerDetails component to render each Player information
 
 # 03/09/2021
 Eric worked on adding functionality in user interface to select players in Friends Page, and add them as friends to player profile, displaying them on PlayerInfo Page
+
+# 03/13/2021
+Eric and Garrett worked on adding SearchFriendsPage component, allowing the user to select filters to use to search for friends. System is now hitting new search API, passing these filters, fetching and displaying results on the screen.
