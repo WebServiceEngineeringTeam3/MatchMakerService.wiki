@@ -78,3 +78,7 @@ Eric worked on adding functionality in user interface to select players in Frien
 
 # 03/13/2021
 Eric and Garrett worked on adding SearchFriendsPage component, allowing the user to select filters to use to search for friends. System is now hitting new search API, passing these filters, fetching and displaying results on the screen.
+Kim added a new table for groups of friends along with some test data.
+
+# 03/14/2021
+Kim created a new stored procedure to insert into the group table and put new queries into GitHub.
