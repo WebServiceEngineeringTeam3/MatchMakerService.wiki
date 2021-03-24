@@ -85,3 +85,6 @@ Kim created a new stored procedure to insert into the group table and put new qu
 
 # 03/16/2021
 Eric worked on creating FriendID and FriendInfo components to change each gamerId being displayed on the player profile page into links so that when the user clicks on any of them, the system will make the call to get that player info and display it on the screen. Also, Eric added cancel buttons on some screens to improve navigation
+
+# 03/23/2021
+Kim backed up the database and put a copy of the schema in Github.
