@@ -88,3 +88,9 @@ Eric worked on creating FriendID and FriendInfo components to change each gamerI
 
 # 03/23/2021
 Kim backed up the database and put a copy of the schema in Github.
+
+# 03/25/2021
+Eric worked on the following:
+* Modified /getPlayer endpoint to include populated groupsList in order to start displaying on User Profile Page
+* Created new GET endpoint /gamer_friends to retrieve full information for each friend on user's friendsList, accepting a list of gamer IDs
+* Modified /group POST endpoint to accept list of gamer_friend_ids to be included in gamer_group_id when saving this group info in DB
