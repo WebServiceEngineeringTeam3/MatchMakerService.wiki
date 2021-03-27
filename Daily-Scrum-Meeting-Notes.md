@@ -94,3 +94,6 @@ Eric worked on the following:
 * Modified /getPlayer endpoint to include populated groupsList in order to start displaying on User Profile Page
 * Created new GET endpoint /gamer_friends to retrieve full information for each friend on user's friendsList, accepting a list of gamer IDs
 * Modified /group POST endpoint to accept list of gamer_friend_ids to be included in gamer_group_id when saving this group info in DB
+
+# 03/26/2021
+Eric worked on creating groups functionality and editing profile functionality in user interface
