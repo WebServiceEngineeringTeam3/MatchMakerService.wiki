@@ -1,0 +1,1 @@
+Our team is using Github Workflows to trigger the build and deployments of user interface and backend application when developers merge back into branches. The results can be seen under Actions tab within each project
